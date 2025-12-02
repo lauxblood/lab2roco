@@ -1,0 +1,147 @@
+/* 🌗 Modo semi-claro moderno */
+body {
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+  background-color: #1e1f22;
+  color: #e8eaed;
+  margin: 0;
+  padding: 24px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 🧭 Encabezados */
+h1, h2, h3 {
+  color: #ffffff;
+  margin-bottom: 16px;
+  font-weight: 650;
+  letter-spacing: 0.6px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+}
+
+/* 📦 Formularios */
+form {
+  background: rgba(35, 36, 38, 0.9);
+  padding: 26px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.55);
+  max-width: 680px;
+  margin-bottom: 48px;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* 🖊️ Campos */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 20px;
+  border: 1px solid #4a4e54;
+  border-radius: 12px;
+  font-size: 16px;
+  background-color: #26282c;
+  color: #e8eaed;
+  transition: border 0.25s, box-shadow 0.25s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #4dabf7;
+  box-shadow: 0 0 8px rgba(77, 171, 247, 0.45);
+  outline: none;
+}
+
+/* 🧨 Botones */
+.btn,
+input[type="submit"],
+button {
+  background: linear-gradient(135deg, #4dabf7, #1e88e5);
+  color: #fff;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform 0.18s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover,
+input[type="submit"]:hover,
+button:hover {
+  transform: translateY(-2.5px);
+  box-shadow: 0 5px 14px rgba(77, 171, 247, 0.55);
+}
+
+/* 📊 Tablas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #26282c;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.55);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+table th, table td {
+  padding: 14px;
+  border-bottom: 1px solid #3a3d41;
+  text-align: left;
+}
+
+table th {
+  background: linear-gradient(135deg, #4dabf7, #1e88e5);
+  color: #fff;
+  font-weight: 650;
+}
+
+/* 🔗 Enlaces */
+a {
+  color: #4dabf7;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  color: #74c0fc;
+  text-decoration: underline;
+}
+
+/* 🖼️ Miniaturas de imágenes */
+img {
+  max-width: 120px;
+  max-height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+/* 💬 Comentarios o bloques */
+ul li {
+  background-color: #26282c;
+  border-left: 4px solid #4dabf7;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+}
+
+/* 🧭 Navbar */
+.navbar {
+  background: rgba(35, 36, 38, 0.95);
+  padding: 16px 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.55);
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
